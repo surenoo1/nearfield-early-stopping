@@ -1,0 +1,5 @@
+Vivado 2026.2, xczu7ev-ffvc1156-2-e, out of context, 4.0 ns clock, 0 routing errors, no critical warnings
+module     LUT FF  DSP BRAM36 WNS(ns) dynamic total
+nf_cwgen   324 278 0   0      2.277   10 mW   0.602 W
+nf_cwmul2  13  23  16  0      1.811   21 mW   0.613 W
+nf_ring    170 76  0   3      1.863   11 mW   0.603 W

@@ -1,0 +1,6 @@
+res/
+figs/
+rpt/
+*.asv
+octave-workspace
+timing
